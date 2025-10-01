@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Landing Page</title>
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#317EFB" />
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Welcome</h1>
+      <div class="cards">
+        <div class="card" onclick="window.location.href='dashboard.html'">
+          Dashboard
+        </div>
+        <div class="card">Reports</div>
+        <div class="card">Settings</div>
+        <div class="card">Profile</div>
+      </div>
+    </div>
+  </body>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("service-worker.js");
+    }
+  </script>
+</html>
